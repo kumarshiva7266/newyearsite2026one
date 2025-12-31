@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "new-year-1",
+      "description": "Fireworks over a city skyline at night",
+      "imageUrl": "https://images.unsplash.com/photo-1704230139547-c71ac068deae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmaXJld29ya3MlMjBjaXR5fGVufDB8fHx8MTc2NzA3ODc2Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fireworks city"
+    },
+    {
+      "id": "new-year-2",
+      "description": "People celebrating New Year with sparklers",
+      "imageUrl": "https://images.unsplash.com/photo-1546271876-af6caec5fae5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxuZXclMjB5ZWFyJTIwY2VsZWJyYXRpb258ZW58MHx8fHwxNzY3MDY1NTg5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "new year celebration"
+    },
+    {
+      "id": "new-year-3",
+      "description": "A glass of champagne with bubbles",
+      "imageUrl": "https://images.unsplash.com/photo-1581775120934-9851ea6cf3e4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2hhbXBhZ25lJTIwdG9hc3R8ZW58MHx8fHwxNzY3MTI4MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "champagne toast"
+    },
+    {
+      "id": "new-year-4",
+      "description": "Abstract lights creating a festive atmosphere",
+      "imageUrl": "https://images.unsplash.com/photo-1550275994-2bc88dc68637?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhYnN0cmFjdCUyMGxpZ2h0c3xlbnwwfHx8fDE3NjcxNTU3NDN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract lights"
+    },
+    {
+      "id": "new-year-5",
+      "description": "Confetti falling over a celebrating crowd",
+      "imageUrl": "https://images.unsplash.com/photo-1666242910770-d0f754d0cd8e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxjb25mZXR0aSUyMGNyb3dkfGVufDB8fHx8MTc2NzE1NTc0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "confetti crowd"
+    },
+    {
+      "id": "new-year-6",
+      "description": "A golden clock striking midnight",
+      "imageUrl": "https://images.unsplash.com/photo-1610534440162-e0e68fbdeca3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtaWRuaWdodCUyMGNsb2NrfGVufDB8fHx8MTc2NzE1NTc0M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "midnight clock"
+    }
+  ]
+}
